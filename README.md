@@ -5,13 +5,13 @@
 
 ---
 
-## 🧠 About the Project
+## About the Project
 Attendo is a web platform that allows authenticated users to manage and record attendance for examination sessions.  
 It provides an intuitive interface for tracking participants, handling user authentication, and organizing session data securely in real time.
 
 ---
 
-## 🧩 Main Features
+## Main Features
 - User authentication via **Google Auth** (integrated with Supabase)  
 - Secure attendance recording and session management  
 - Responsive interface built with **TailwindCSS**  
@@ -21,7 +21,7 @@ It provides an intuitive interface for tracking participants, handling user auth
 
 ---
 
-## 🛠️ Technologies Used
+## Technologies Used
 - **Framework:** Vue.js 3  
 - **Authentication & Database:** Supabase  
 - **UI Styling:** TailwindCSS  
@@ -31,7 +31,7 @@ It provides an intuitive interface for tracking participants, handling user auth
 
 ---
 
-## 🧱 Project Structure
+## Project Structure
 src/
 ├── components/ # Reusable UI components
 ├── pages/ # Application views
