@@ -1,4 +1,4 @@
-# 🧾 Attendo – Exam Attendance Management App
+# Attendo – Exam Attendance Management App
 
 > A web application for managing student attendance during exam sessions.
 > The project demonstrates the integration of modern front-end technologies with cloud-based authentication and data management.
